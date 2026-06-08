@@ -33,3 +33,17 @@
 # Ignore key files for decrypting credentials and more.
 /config/*.key
 
+
+.env
+.env.local
+.env.*.local
+.idea
+.vscode
+*.swp
+*.swo
+*.backup
+*~
+vendor
+data/
+data/
+
